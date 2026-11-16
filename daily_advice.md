@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** November 15, 2026  
-**Advice:** Remember to pull before you push: git pull origin main && git push origin branch-name
+**Date:** November 16, 2026  
+**Advice:** Document your code - your future self will thank you.
 
 ---
 
