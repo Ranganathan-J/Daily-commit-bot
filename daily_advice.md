@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** November 16, 2026  
-**Advice:** Document your code - your future self will thank you.
+**Date:** December 01, 2026  
+**Advice:** Use git bisect to find the commit that introduced a bug.
 
 ---
 
