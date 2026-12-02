@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 01, 2026  
-**Advice:** Use git bisect to find the commit that introduced a bug.
+**Date:** December 02, 2026  
+**Advice:** Write unit tests before implementing your features (TDD approach).
 
 ---
 
