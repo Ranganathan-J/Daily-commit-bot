@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 02, 2026  
-**Advice:** Write unit tests before implementing your features (TDD approach).
+**Date:** December 03, 2026  
+**Advice:** Use git log --oneline to see a clean commit history.
 
 ---
 
