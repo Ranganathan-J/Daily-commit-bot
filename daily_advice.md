@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 03, 2026  
-**Advice:** Use git log --oneline to see a clean commit history.
+**Date:** December 04, 2026  
+**Advice:** Use meaningful variable names - code should read like English.
 
 ---
 
