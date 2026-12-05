@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 04, 2026  
-**Advice:** Use meaningful variable names - code should read like English.
+**Date:** December 05, 2026  
+**Advice:** Use git cherry-pick to apply specific commits to other branches.
 
 ---
 
