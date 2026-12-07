@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 06, 2026  
-**Advice:** Use git log --oneline to see a clean commit history.
+**Date:** December 07, 2026  
+**Advice:** Use git tag to mark important releases: git tag -a v1.0.0 -m "Release version 1.0.0"
 
 ---
 
