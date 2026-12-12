@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 11, 2026  
-**Advice:** Always handle errors gracefully in your applications.
+**Date:** December 12, 2026  
+**Advice:** Use git tag to mark important releases: git tag -a v1.0.0 -m "Release version 1.0.0"
 
 ---
 
