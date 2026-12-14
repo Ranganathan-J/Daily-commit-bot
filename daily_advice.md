@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 13, 2026  
-**Advice:** Refactor regularly to keep your codebase clean and maintainable.
+**Date:** December 14, 2026  
+**Advice:** Document your code - your future self will thank you.
 
 ---
 
