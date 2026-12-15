@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 14, 2026  
-**Advice:** Document your code - your future self will thank you.
+**Date:** December 15, 2026  
+**Advice:** Use git diff to review changes before committing: git diff --staged
 
 ---
 
