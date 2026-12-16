@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 15, 2026  
-**Advice:** Use git diff to review changes before committing: git diff --staged
+**Date:** December 16, 2026  
+**Advice:** Use git tag to mark important releases: git tag -a v1.0.0 -m "Release version 1.0.0"
 
 ---
 
