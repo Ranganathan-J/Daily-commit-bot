@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 18, 2026  
-**Advice:** Refactor regularly to keep your codebase clean and maintainable.
+**Date:** December 19, 2026  
+**Advice:** Create small, focused functions that do one thing well.
 
 ---
 
