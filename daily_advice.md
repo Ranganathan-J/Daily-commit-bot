@@ -5,7 +5,7 @@
 
 ---
 
-**Date:** December 20, 2026  
+**Date:** December 21, 2026  
 **Advice:** Use git reset --soft HEAD~1 to undo the last commit but keep changes staged.
 
 ---
