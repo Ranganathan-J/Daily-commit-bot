@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 23, 2026  
-**Advice:** Use git branch for feature development: git checkout -b feature/new-feature
+**Date:** December 24, 2026  
+**Advice:** Write code comments that explain complex business logic.
 
 ---
 
