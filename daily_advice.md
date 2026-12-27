@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 26, 2026  
-**Advice:** Use git branch for feature development: git checkout -b feature/new-feature
+**Date:** December 27, 2026  
+**Advice:** Follow the DRY principle: Don't Repeat Yourself.
 
 ---
 
