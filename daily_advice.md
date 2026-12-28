@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 27, 2026  
-**Advice:** Follow the DRY principle: Don't Repeat Yourself.
+**Date:** December 28, 2026  
+**Advice:** Use git diff to review changes before committing: git diff --staged
 
 ---
 
