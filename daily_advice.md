@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 28, 2026  
-**Advice:** Use git diff to review changes before committing: git diff --staged
+**Date:** December 29, 2026  
+**Advice:** Use git config --global alias.st status to create useful shortcuts.
 
 ---
 
