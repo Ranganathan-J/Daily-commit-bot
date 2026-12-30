@@ -5,8 +5,8 @@
 
 ---
 
-**Date:** December 29, 2026  
-**Advice:** Use git config --global alias.st status to create useful shortcuts.
+**Date:** December 30, 2026  
+**Advice:** Use git stash to temporarily save changes: git stash push -m "work in progress"
 
 ---
 
